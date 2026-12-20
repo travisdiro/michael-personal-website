@@ -1,0 +1,11 @@
+{
+  "name": "Emily Profile",
+  "short_name": "Profile",
+  "start_url": "./mysite.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
+  "icons": [
+    { "src": "pic.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
