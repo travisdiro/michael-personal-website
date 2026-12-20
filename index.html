@@ -1,153 +1,156 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Michael | My Website</title>
+<title>Michael Okyere | Frontend Developer</title>
+<meta name="description" content="The personal portfolio of Michael Okyere, an aspiring frontend developer.">
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #071426;
-    color: white;
-    line-height: 1.7;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: #f1f5f9;
+  line-height: 1.7;
 }
 
 header {
-    background: #10243e;
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
+  background: #0d2038;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
-.logo {
-    font-size: 26px;
-    font-weight: bold;
-    color: #38d9ff;
-}
+header h2 { color: #38bdf8; }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 15px;
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-size: 14px;
 }
 
+nav a:hover { color: #38bdf8; }
+
 section {
-    padding: 75px 10%;
-    text-align: center;
+  padding: 75px 10%;
+  text-align: center;
+  scroll-margin-top: 75px;
 }
 
 .hero {
-    min-height: 550px;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 40px;
-}
-
-.hero-text {
-    max-width: 500px;
-    text-align: left;
-}
-
-h1 {
-    font-size: 45px;
-    margin: 15px 0;
-}
-
-h1 span, h2, h3 {
-    color: #38d9ff;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .profile-image {
-    width: 260px;
-    height: 320px;
-    object-fit: cover;
-    border-radius: 25px;
-    border: 4px solid #38d9ff;
-    box-shadow: 0 0 25px #38d9ff;
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.hero p, .section-text {
+  max-width: 720px;
+  margin: 0 auto 22px;
+  color: #cbd5e1;
 }
 
 .button {
-    display: inline-block;
-    background: #38d9ff;
-    color: #071426;
-    padding: 12px 25px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 20px;
+  display: inline-block;
+  background: #0284c7;
+  color: white;
+  padding: 11px 22px;
+  margin: 7px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #0369a1;
+  transform: translateY(-2px);
 }
 
 .cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
 }
 
 .card {
-    background: #142b49;
-    padding: 30px;
-    border-radius: 15px;
-    width: 250px;
-    border: 1px solid #38d9ff;
+  background: #10243d;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #24506d;
+  transition: 0.3s;
 }
+
+.card:hover { transform: translateY(-5px); }
 
 .card h3 {
-    margin-bottom: 12px;
+  color: #38bdf8;
+  margin-bottom: 12px;
 }
 
-.section-text {
-    max-width: 750px;
-    margin: auto;
-    color: #d1ddec;
+.card p { color: #cbd5e1; }
+
+.skills span {
+  display: inline-block;
+  background: #102f4c;
+  color: #7dd3fc;
+  padding: 10px 18px;
+  margin: 7px;
+  border-radius: 20px;
 }
 
-.contact {
-    background: #10243e;
-}
+#about, #projects { background: #0b1c30; }
+
+.contact { background: #0d2038; }
 
 footer {
-    text-align: center;
-    padding: 25px;
-    background: #06101e;
+  background: #050e1b;
+  text-align: center;
+  padding: 25px;
+  color: #cbd5e1;
 }
 
-@media(max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 5px;
-        font-size: 13px;
-    }
-
-    .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-    }
-
-    .hero-text {
-        text-align: center;
-    }
-
-    h1 {
-        font-size: 34px;
-    }
+@media (max-width: 600px) {
+  header { justify-content: center; }
+  nav { text-align: center; }
+  nav a { display: inline-block; margin: 5px; }
+  h1 { font-size: 34px; }
+  section { padding: 55px 7%; }
 }
 </style>
 </head>
@@ -155,102 +158,119 @@ footer {
 <body>
 
 <header>
-    <div class="logo">Michael.</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+  <h2>Michael Okyere</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <section class="hero" id="home">
-    <div class="hero-text">
-        <p>WELCOME TO MY PERSONAL WEBSITE</p>
-        <h1>Hello, I'm <span>Michael!</span></h1>
-        <p>
-            I'm an ambitious learner exploring technology,
-            creativity and web development.
-            Welcome to my personal website.
-        </p>
-        <a href="#about" class="button">Discover My Story</a>
-    </div>
-
-    <img src="profile.webp"
-         alt="Michael's photograph"
-         class="profile-image">
+  <img src="profile.webp" alt="Michael Okyere" class="profile-image">
+  <h1>Hello, I'm Michael!</h1>
+  <h2>Aspiring Frontend Developer</h2>
+  <p>
+    Welcome to my personal portfolio. I'm passionate about technology,
+    creativity and learning how to build modern websites.
+  </p>
+  <a href="#projects" class="button">Explore My Projects</a>
+  <a href="#contact" class="button">Contact Me</a>
 </section>
 
 <section id="about">
-    <h2>About Me</h2>
-    <p class="section-text">
-        My name is Michael. I am an ambitious and hardworking
-        individual with a passion for technology, creativity,
-        and personal growth.
-
-        I enjoy learning new skills, exploring new opportunities,
-        and challenging myself to become better every day.
-        This website is where I share my journey with the world.
-    </p>
+  <h2>About Me</h2>
+  <p class="section-text">
+    My name is Michael Okyere. I am an aspiring Frontend Developer
+    who enjoys learning new things and exploring technology.
+    I am currently developing my skills in HTML, CSS and JavaScript.
+    My goal is to become a skilled developer and create useful,
+    attractive and user-friendly websites.
+  </p>
 </section>
 
 <section id="skills">
-    <h2>My Skills</h2>
-    <p class="section-text">These are the technologies I am learning.</p>
+  <h2>My Skills</h2>
+  <p class="section-text">
+    These are the technologies and tools I am currently learning
+    and practising.
+  </p>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript - Learning</span>
+    <span>Responsive Design</span>
+    <span>GitHub</span>
+  </div>
+</section>
 
-    <div class="cards">
-        <div class="card">
-            <h3>HTML</h3>
-            <p>Building website structures.</p>
-        </div>
-
-        <div class="card">
-            <h3>CSS</h3>
-            <p>Designing beautiful websites.</p>
-        </div>
-
-        <div class="card">
-            <h3>JavaScript</h3>
-            <p>Learning interactive programming.</p>
-        </div>
+<section id="experience">
+  <h2>My Learning Journey</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Learning the foundations of building websites with HTML and CSS.</p>
     </div>
+    <div class="card">
+      <h3>Programming</h3>
+      <p>Developing my understanding of JavaScript and interactive websites.</p>
+    </div>
+    <div class="card">
+      <h3>Personal Growth</h3>
+      <p>Practising, improving and building new projects as I learn.</p>
+    </div>
+  </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>My First Website</h3>
-            <p>My first personal portfolio project.</p>
-        </div>
-
-        <div class="card">
-            <h3>Future Projects</h3>
-            <p>More creative projects coming soon.</p>
-        </div>
-
-        <div class="card">
-            <h3>My Learning Journey</h3>
-            <p>Developing my web development skills.</p>
-        </div>
+  <h2>My Projects</h2>
+  <p class="section-text">
+    Here are some of my personal learning projects.
+  </p>
+  <div class="cards">
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>A personal website built with HTML and CSS to introduce myself.</p>
     </div>
+    <div class="card">
+      <h3>Website Design Practice</h3>
+      <p>Practising layouts, colours and responsive website design.</p>
+    </div>
+    <div class="card">
+      <h3>Future Projects</h3>
+      <p>More projects coming as I continue learning and improving.</p>
+    </div>
+  </div>
 </section>
 
-<section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <p class="section-text">
-        Thank you for visiting my website.
-        I would love to hear from you.
-    </p>
+<section class="contact" id="contact">
+  <h2>Let's Connect</h2>
+  <p class="section-text">
+    Thank you for visiting my portfolio. Feel free to contact me
+    or connect with me professionally.
+  </p>
 
-    <a href="mailto:your-email@example.com" class="button">
-        Send Me an Email
-    </a>
+  <a href="mailto:michaelokyere752@gmail.com" class="button">
+    Send Me an Email
+  </a>
+
+  <a href="https://www.linkedin.com/in/michael-okyere-b6589733b/"
+     class="button" target="_blank" rel="noopener noreferrer">
+    LinkedIn Profile
+  </a>
+
+  <a href="https://github.com/travisdro"
+     class="button" target="_blank" rel="noopener noreferrer">
+    GitHub Profile
+  </a>
 </section>
 
 <footer>
-    <p>© 2026 Michael. My Personal Portfolio.</p>
+  <p>&copy; 2026 Michael Okyere. All rights reserved.</p>
+  <p>Built with HTML and CSS.</p>
 </footer>
 
 </body>
